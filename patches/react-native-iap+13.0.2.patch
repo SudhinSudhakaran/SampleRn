@@ -1,0 +1,17 @@
+diff --git a/node_modules/react-native-iap/ios/RNIapIosSk2.swift b/node_modules/react-native-iap/ios/RNIapIosSk2.swift
+index 16440e1..b402efd 100644
+--- a/node_modules/react-native-iap/ios/RNIapIosSk2.swift
++++ b/node_modules/react-native-iap/ios/RNIapIosSk2.swift
+@@ -1114,10 +1114,8 @@ class RNIapIosSk2iOS15: Sk2Delegate {
+                         var result: [String: Any] = [:]
+ 
+                         // Add iOS 18.4+ properties
+-                        if #available(iOS 18.4, tvOS 18.4, *) {
+-                            result["appTransactionID"] = appTransaction.appTransactionID
+-                            result["originalPlatform"] = appTransaction.originalPlatform
+-                        }
++                    
++                         
+ 
+                         // Add other AppTransaction properties
+                         result["originalAppVersion"] = appTransaction.originalAppVersion
